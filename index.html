@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>نادي القوة الرياضي</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a href="#top" class="logo">نادي <span>القوة</span></a>
+    <button class="menu-btn" id="menuBtn" type="button">القائمة</button>
+    <nav id="nav">
+      <a href="#programs">البرامج</a>
+      <a href="#pricing">الاشتراكات</a>
+      <a href="#schedule">المواعيد</a>
+      <a href="#tools">حاسبة الجسم</a>
+      <a href="#contact">تواصل معنا</a>
+      <button class="theme-btn" id="themeBtn" type="button">الوضع الداكن</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <h1>ابدأ رحلتك نحو لياقة أفضل</h1>
+      <p>أجهزة حديثة ومدربون معتمدون وبرامج تناسب كل المستويات، في مكان واحد.</p>
+      <a href="#contact" class="btn">احجز حصة تجريبية</a>
+    </div>
+  </div>
+
+  <section class="alt">
+    <div class="wrap grid">
+      <div class="card stat"><b>800+</b>عضو نشط</div>
+      <div class="card stat"><b>15</b>مدرب معتمد</div>
+      <div class="card stat"><b>60+</b>جهاز ومعدة</div>
+      <div class="card stat"><b>7 أيام</b>في الأسبوع</div>
+    </div>
+  </section>
+
+  <section id="programs">
+    <div class="wrap">
+      <h2>البرامج</h2>
+      <div class="grid">
+        <div class="card"><h3>بناء العضلات</h3><p>تمارين مقاومة وأوزان حرة مع خطة تغذية مناسبة.</p></div>
+        <div class="card"><h3>خسارة الوزن</h3><p>مزيج من الكارديو وتمارين القوة لحرق الدهون تدريجيا.</p></div>
+        <div class="card"><h3>اللياقة العامة</h3><p>تمارين متنوعة لرفع التحمل والمرونة والنشاط اليومي.</p></div>
+        <div class="card"><h3>تدريب شخصي</h3><p>مدرب مخصص لك في كل حصة وخطة حسب هدفك.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="alt">
+    <div class="wrap">
+      <h2>الاشتراكات</h2>
+      <div class="toggle" id="planToggle">
+        <button type="button" data-mode="month" class="on">شهري</button>
+        <button type="button" data-mode="year">سنوي (خصم 20%)</button>
+      </div>
+      <div class="grid">
+        <div class="card"><h3>أساسي</h3><div class="price"><span class="amt" data-m="300">300</span> <small>جنيه / <span class="per">شهر</span></small></div><ul><li>استخدام الأجهزة</li><li>خزانة شخصية</li></ul></div>
+        <div class="card"><h3>متقدم</h3><div class="price"><span class="amt" data-m="500">500</span> <small>جنيه / <span class="per">شهر</span></small></div><ul><li>كل مزايا الأساسي</li><li>حصص جماعية</li><li>متابعة شهرية</li></ul></div>
+        <div class="card"><h3>مميز</h3><div class="price"><span class="amt" data-m="900">900</span> <small>جنيه / <span class="per">شهر</span></small></div><ul><li>كل مزايا المتقدم</li><li>تدريب شخصي</li><li>خطة تغذية</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <h2>مواعيد العمل</h2>
+      <div class="table-box">
+        <table>
+          <thead><tr><th>اليوم</th><th>من</th><th>إلى</th><th>حصص جماعية</th></tr></thead>
+          <tbody>
+            <tr><td>السبت - الخميس</td><td>6:00 صباحا</td><td>12:00 منتصف الليل</td><td>6:00 مساء</td></tr>
+            <tr><td>الجمعة</td><td>10:00 صباحا</td><td>10:00 مساء</td><td>5:00 مساء</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools" class="alt">
+    <div class="wrap two">
+      <div>
+        <h2>حاسبة مؤشر كتلة الجسم</h2>
+        <div class="row">
+          <div><label for="w">الوزن (كجم)</label><input id="w" type="number" min="20" max="300" inputmode="decimal"></div>
+          <div><label for="h">الطول (سم)</label><input id="h" type="number" min="100" max="250" inputmode="decimal"></div>
+        </div>
+        <p><button class="btn" id="bmiBtn" type="button">احسب</button></p>
+        <div class="result" id="bmiOut"></div>
+      </div>
+      <div id="contact">
+        <h2>تواصل معنا</h2>
+        <form id="form" novalidate>
+          <label for="n">الاسم</label><input id="n" type="text">
+          <label for="p">رقم الهاتف</label><input id="p" type="tel" inputmode="tel">
+          <label for="g">الهدف</label>
+          <select id="g"><option>بناء العضلات</option><option>خسارة الوزن</option><option>اللياقة العامة</option><option>تدريب شخصي</option></select>
+          <p><button class="btn" type="submit">إرسال</button></p>
+          <div class="msg" id="formOut" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">نادي القوة الرياضي - جميع الحقوق محفوظة</div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
